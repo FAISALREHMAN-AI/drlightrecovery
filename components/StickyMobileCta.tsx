@@ -10,7 +10,7 @@ export default function StickyMobileCta({
   whatsappLabel = "WhatsApp",
 }: StickyMobileCtaProps) {
   return (
-    <div className="fixed bottom-0 left-0 right-0 z-50 p-3 bg-neutral-950/95 backdrop-blur-md border-t border-neutral-800 md:hidden flex gap-3 shadow-2xl">
+    <div className="fixed bottom-0 left-0 right-0 z-50 p-3 bg-neutral-950/95 border-t border-neutral-800 md:hidden flex gap-3 shadow-2xl">
       {/* Direct Phone Call */}
       <a
         href="tel:+971528787066"

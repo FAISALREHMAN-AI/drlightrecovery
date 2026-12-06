@@ -8,7 +8,7 @@ export default function Footer() {
   const emailAddress = "drlightrecovery@gmail.com";
 
   return (
-    <footer className="relative z-20 bg-neutral-950/95 backdrop-blur-md border-t border-neutral-800 text-neutral-300 text-sm pt-16 pb-36 md:pb-16">
+    <footer className="relative z-20 bg-neutral-950/95 border-t border-neutral-800 text-neutral-300 text-sm pt-16 pb-36 md:pb-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8 mb-12">
           {/* SECTION 1 — COMPANY BRANDING */}
@@ -20,6 +20,8 @@ export default function Footer() {
                   alt="DR LIGHT RECOVERY Logo"
                   width={48}
                   height={48}
+                  sizes="48px"
+                  quality={80}
                   className="object-contain w-full h-full"
                 />
               </div>

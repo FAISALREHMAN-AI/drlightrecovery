@@ -34,7 +34,7 @@ export default function Header() {
   const instagramUrl = "https://www.instagram.com/drlightrecovery?igsh=NjBoNGszNzF1MTIx";
 
   return (
-    <header className="fixed top-0 left-0 w-full z-40 bg-black/95 backdrop-blur-md border-b border-neutral-800/80">
+    <header className="fixed top-0 left-0 w-full z-40 bg-black/95 border-b border-neutral-800/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-2">
         {/* LOGO & BRAND NAME */}
         <Link href="/" className="flex items-center gap-2.5 sm:gap-3 group flex-shrink-0">
@@ -44,6 +44,8 @@ export default function Header() {
               alt="DR LIGHT RECOVERY Logo"
               width={48}
               height={48}
+              sizes="48px"
+              quality={80}
               priority
               className="object-contain w-full h-full"
             />
